@@ -437,14 +437,6 @@ IX — Lista de integrantes.
 
 **Art. 100º** A permanência na instituição representa o compromisso com a justiça, a responsabilidade e o respeito às normas do Ceará RP.
 
----
-
-# TERMO DE COMPROMISSO INSTITUCIONAL
-
-Eu, integrante do Supremo Tribunal Federal do Ceará RP, declaro que li e compreendi o presente Regulamento Geral e me comprometo a respeitar suas disposições.
-
-Reconheço que o cargo que ocupo exige responsabilidade, imparcialidade, respeito e compromisso com a instituição.
-
 **SUPREMO TRIBUNAL FEDERAL — STF**  
 **CEARÁ RP**
 
